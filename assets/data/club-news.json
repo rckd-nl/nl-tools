@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-11-29T02:05:16Z",
+  "generatedAt": "2026-11-29T10:21:47Z",
   "maxItems": 100,
   "sources": [
     {
@@ -86,10 +86,10 @@
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "https://gateshead-fc.com/feed/",
-      "ok": true,
-      "count": 12,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "https://www.wealdstonefc.com/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Woking",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "https://www.southshieldsfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "https://southportfc.net/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "https://dwfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Dover Athletic",
@@ -581,6 +581,51 @@
     }
   ],
   "items": [
+    {
+      "club": "Macclesfield",
+      "code": "MAC",
+      "short": "Macclesfield",
+      "domain": "macclesfieldfc.com",
+      "title": "TICKET NEWS: SOUTHPORT (A)",
+      "url": "https://macclesfieldfc.com/latest-news/ticket-news-southport-a-2/",
+      "published": "2026-11-29T10:00:51Z"
+    },
+    {
+      "club": "Chippenham Town",
+      "code": "CHI",
+      "short": "Chippenham",
+      "domain": "chippenhamtown.com",
+      "title": "🎤 𝗣𝗼𝘀𝘁-𝗠𝗮𝘁𝗰𝗵 | Gary Horgan on our match with Bath City",
+      "url": "https://chippenhamtown.com/11/29/%f0%9f%8e%a4-%f0%9d%97%a3%f0%9d%97%bc%f0%9d%98%80%f0%9d%98%81-%f0%9d%97%a0%f0%9d%97%ae%f0%9d%98%81%f0%9d%97%b0%f0%9d%97%b5-gary-horgan-on-our-match-with-bath-city/",
+      "published": "2026-11-29T10:00:20Z"
+    },
+    {
+      "club": "Torquay United",
+      "code": "TOR",
+      "short": "Torquay",
+      "domain": "torquayunited.com",
+      "title": "Highlights: Chelmsford City (H)",
+      "url": "https://torquayunited.com/highlights-chelmsford-city-h-2/",
+      "published": "2026-11-29T09:51:14Z"
+    },
+    {
+      "club": "Horsham",
+      "code": "HRS",
+      "short": "Horsham",
+      "domain": "horshamfc.co.uk",
+      "title": "Billericay Town 1 Horsham 0 – match report",
+      "url": "https://www.horshamfc.co.uk/2026/11/29/billericay-town-1-horsham-0-match-report/",
+      "published": "2026-11-29T09:33:35Z"
+    },
+    {
+      "club": "Bath City",
+      "code": "BAT",
+      "short": "Bath",
+      "domain": "bathcityfc.com",
+      "title": "Watch Scott Bartlett’s Chippenham Town post-match interview",
+      "url": "https://www.bathcityfc.com/watch-scott-bartletts-chippenham-town-post-match-interview-2/",
+      "published": "2026-11-29T08:45:34Z"
+    },
     {
       "club": "Hereford",
       "code": "HER",
@@ -897,15 +942,6 @@
       "published": "2026-11-28T18:45:30Z"
     },
     {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Match Report | Dorking Wanderers 2-1 Farnborough",
-      "url": "https://dwfc.co.uk/2026/11/match-report-dorking-wanderers-2-1-farnborough/",
-      "published": "2026-11-28T18:40:30Z"
-    },
-    {
       "club": "Truro City",
       "code": "TRU",
       "short": "Truro",
@@ -922,15 +958,6 @@
       "title": "“𝗧𝗵𝗲 𝗳𝗶𝗿𝘀𝘁 𝗴𝗼𝗮𝗹 𝗶𝘀 𝗵𝘂𝗴𝗲 𝗶𝗻 𝗮𝗻𝘆 𝗴𝗮𝗺𝗲” | Scott Rogers post – Maidenhead United (H)",
       "url": "https://wsmafc.co.uk/%f0%9d%97%a7%f0%9d%97%b5%f0%9d%97%b2-%f0%9d%97%b3%f0%9d%97%b6%f0%9d%97%bf%f0%9d%98%80%f0%9d%98%81-%f0%9d%97%b4%f0%9d%97%bc%f0%9d%97%ae%f0%9d%97%b9-%f0%9d%97%b6%f0%9d%98%80-%f0%9d%97%b5%f0%9d%98%82/",
       "published": "2026-11-28T18:26:27Z"
-    },
-    {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Farnborough (H) | Marc White’s Post Match Interview",
-      "url": "https://dwfc.co.uk/2026/11/farnborough-h-marc-whites-post-match-interview/",
-      "published": "2026-11-28T18:26:25Z"
     },
     {
       "club": "Worthing",
@@ -1095,15 +1122,6 @@
       "published": "2026-11-28T16:07:55Z"
     },
     {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Farnborough (H) | Marc White’s Pre-Match Interview",
-      "url": "https://dwfc.co.uk/2026/11/farnborough-h-marc-whites-pre-match-interview/",
-      "published": "2026-11-28T14:25:07Z"
-    },
-    {
       "club": "Carlisle United",
       "code": "CAR",
       "short": "Carlisle",
@@ -1167,15 +1185,6 @@
       "published": "2026-11-28T12:01:27Z"
     },
     {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Signing | Iwan Murray",
-      "url": "https://southportfc.net/signing-iwan-murray/",
-      "published": "2026-11-28T12:00:33Z"
-    },
-    {
       "club": "Farnborough",
       "code": "FAB",
       "short": "Farnborough",
@@ -1192,15 +1201,6 @@
       "title": "PREVIEW | Scarborough Athletic vs Hereford FC",
       "url": "https://herefordfc.co.uk/2026/11/preview-scarborough-athletic-vs-hereford-fc-2/",
       "published": "2026-11-28T11:30:31Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Signing | Malachi Sharpe",
-      "url": "https://southportfc.net/signing-malachi-sharpe/",
-      "published": "2026-11-28T11:30:05Z"
     },
     {
       "club": "Torquay United",
@@ -1264,24 +1264,6 @@
       "title": "CULLEN RECALLED BY COASTERS",
       "url": "https://afcfylde.co.uk/news/2026/november/28/cullen-recalled-by-coasters/",
       "published": "2026-11-28T09:00:00Z"
-    },
-    {
-      "club": "Wealdstone",
-      "code": "WEA",
-      "short": "Wealdstone",
-      "domain": "wealdstone-fc.com",
-      "title": "MATCH REPORT: Scunthorpe United 4-1 Wealdstone",
-      "url": "https://www.wealdstonefc.com/summary-scunthorpe-united-4-1-wealdstone/",
-      "published": "2026-11-27T23:46:47Z"
-    },
-    {
-      "club": "Wealdstone",
-      "code": "WEA",
-      "short": "Wealdstone",
-      "domain": "wealdstone-fc.com",
-      "title": "VIDEO REACTION: “I’m Embarrassed – And I Feel For The Fans” – Waddock’s Iron View",
-      "url": "https://www.wealdstonefc.com/video-reaction-im-embarrassed-and-i-feel-for-the-fans-waddocks-iron-view/",
-      "published": "2026-11-27T23:19:32Z"
     },
     {
       "club": "Weston-super-Mare",
@@ -1392,15 +1374,6 @@
       "published": "2026-11-27T18:25:24Z"
     },
     {
-      "club": "South Shields",
-      "code": "SSH",
-      "short": "South Shields",
-      "domain": "southshieldsfc.co.uk",
-      "title": "Jack Roles departs for Chelmsford",
-      "url": "https://www.southshieldsfc.co.uk/jack-roles-departs-for-chelmsford/",
-      "published": "2026-11-27T18:19:11Z"
-    },
-    {
       "club": "Macclesfield",
       "code": "MAC",
       "short": "Macclesfield",
@@ -1480,6 +1453,33 @@
       "title": "New date confirmed for U18s match at home to Yate Town",
       "url": "https://wsmafc.co.uk/new-date-confirmed-for-u18s-match-at-home-to-yate-town/",
       "published": "2026-11-27T17:00:33Z"
+    },
+    {
+      "club": "Maidstone United",
+      "code": "MSU",
+      "short": "Maidstone",
+      "domain": "maidstoneunited.co.uk",
+      "title": "Key info: Chesham United",
+      "url": "https://maidstoneunited.co.uk/11/27/key-info-chesham-united-3/",
+      "published": "2026-11-27T17:00:32Z"
+    },
+    {
+      "club": "Hereford",
+      "code": "HER",
+      "short": "Hereford",
+      "domain": "herefordfc.co.uk",
+      "title": "LOAN | Bulls Agree Deal for Reading Defender Duah",
+      "url": "https://herefordfc.co.uk/2026/11/loan-bulls-agree-deal-for-reading-defender-duah/",
+      "published": "2026-11-27T17:00:11Z"
+    },
+    {
+      "club": "Macclesfield",
+      "code": "MAC",
+      "short": "Macclesfield",
+      "domain": "macclesfieldfc.com",
+      "title": "SAM MURRAY SECURES SILKMEN MOVE",
+      "url": "https://macclesfieldfc.com/latest-news/sam-murray-secures-silkmen-move/",
+      "published": "2026-11-27T17:00:06Z"
     }
   ]
 }
