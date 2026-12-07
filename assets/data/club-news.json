@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-06T21:32:52Z",
+  "generatedAt": "2026-12-07T02:57:13Z",
   "maxItems": 100,
   "sources": [
     {
@@ -129,7 +129,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 403"
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "club": "Southend United",
@@ -249,7 +249,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 202"
     },
     {
       "club": "Curzon Ashton",
@@ -329,7 +329,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "club": "Peterborough Sports",
@@ -510,10 +510,10 @@
     {
       "club": "Horsham",
       "domain": "horshamfc.co.uk",
-      "feed": "https://www.horshamfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 202"
     },
     {
       "club": "Maidenhead United",
@@ -581,6 +581,24 @@
     }
   ],
   "items": [
+    {
+      "club": "Weston-super-Mare",
+      "code": "WSM",
+      "short": "Weston-s-Mare",
+      "domain": "wsmafc.co.uk",
+      "title": "Report: Weston Women unable to take 3 needed points back to the top of the table to extend their lead",
+      "url": "https://wsmafc.co.uk/report-weston-women-unable-to-take-3-needed-points-back-to-the-top-of-the-table-and-unable-to-extend-their-lead/",
+      "published": "2026-12-06T23:31:49Z"
+    },
+    {
+      "club": "Altrincham",
+      "code": "ALT",
+      "short": "Altrincham",
+      "domain": "altrinchamfc.com",
+      "title": "Alty Women Sunk By Two Late Goals",
+      "url": "https://altrinchamfc.com/blogs/news/alty-women-sunk-by-two-late-goals",
+      "published": "2026-12-06T21:50:00Z"
+    },
     {
       "club": "Radcliffe",
       "code": "RAD",
@@ -760,15 +778,6 @@
       "title": "Highlights: Oxford City (H)",
       "url": "https://chesterfc.com/12/06/highlights-oxford-city-h/",
       "published": "2026-12-06T12:33:52Z"
-    },
-    {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "Horsham 2 Weston-super-Mare 1 – match report",
-      "url": "https://www.horshamfc.co.uk/2026/12/06/horsham-2-weston-super-mare-1-match-report/",
-      "published": "2026-12-06T12:11:22Z"
     },
     {
       "club": "Spennymoor Town",
@@ -1471,15 +1480,6 @@
       "title": "Match Report | York City 6-2 Carlisle United",
       "url": "https://www.yorkcityfootballclub.co.uk/undefined/news/2026/december/05/match-report---york-city-6-2-carlisle-united/",
       "published": "2026-12-05T17:15:27Z"
-    },
-    {
-      "club": "Eastleigh",
-      "code": "EAS",
-      "short": "Eastleigh",
-      "domain": "eastleighfc.com",
-      "title": "Report: Solihull Moors 2-1 Eastleigh",
-      "url": "https://eastleighfc.com/2026/12/report-solihull-moors-2-1-eastleigh/",
-      "published": "2026-12-05T17:06:20Z"
     }
   ]
 }
