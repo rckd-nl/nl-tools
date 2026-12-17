@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-17T02:52:41Z",
+  "generatedAt": "2026-12-17T09:48:01Z",
   "maxItems": 100,
   "sources": [
     {
@@ -70,10 +70,10 @@
     {
       "club": "FC Halifax Town",
       "domain": "fchalifaxtown.com",
-      "feed": "https://fchalifaxtown.com/feed/",
-      "ok": true,
-      "count": 1,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "club": "Forest Green Rovers",
@@ -86,10 +86,10 @@
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "https://gateshead-fc.com/feed/",
-      "ok": true,
-      "count": 12,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "https://www.wealdstonefc.com/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Woking",
@@ -249,7 +249,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 202"
     },
     {
       "club": "Curzon Ashton",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "https://www.southshieldsfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "https://southportfc.net/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "https://dwfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Dover Athletic",
@@ -510,10 +510,10 @@
     {
       "club": "Horsham",
       "domain": "horshamfc.co.uk",
-      "feed": "https://www.horshamfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 202"
     },
     {
       "club": "Maidenhead United",
@@ -581,6 +581,24 @@
     }
   ],
   "items": [
+    {
+      "club": "Dover Athletic",
+      "code": "DOV",
+      "short": "Dover",
+      "domain": "doverathletic.com",
+      "title": "Up Next: Slough Town vs Dover Athletic",
+      "url": "https://doverathletic.com/news/up-next-slough-town-vs-dover-athletic-2/",
+      "published": "2026-12-17T09:12:07Z"
+    },
+    {
+      "club": "King's Lynn Town",
+      "code": "KLT",
+      "short": "King's Lynn",
+      "domain": "kltown.co.uk",
+      "title": "Match Guide - Chester (H)",
+      "url": "https://kltown.co.uk/news/2026/12/17/match-guide-chester-h",
+      "published": "2026-12-17T08:51:38Z"
+    },
     {
       "club": "York City",
       "code": "YOR",
@@ -724,15 +742,6 @@
       "title": "Ticket Details: Scarborough Athletic (A)",
       "url": "https://chesterfc.com/12/16/ticket-details-scarborough-athletic-a/",
       "published": "2026-12-16T14:25:26Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "AWAY TICKETS LIMITED AVAILABILITY CHESTER & CHORLEY",
-      "url": "https://southportfc.net/away-tickets-limited-availability-chester-chorley/",
-      "published": "2026-12-16T14:14:55Z"
     },
     {
       "club": "Chelmsford City",
@@ -897,15 +906,6 @@
       "published": "2026-12-16T09:15:32Z"
     },
     {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Medical Update | 16/12/26",
-      "url": "https://dwfc.co.uk/2026/12/medical-update-16-12-26/",
-      "published": "2026-12-16T09:00:16Z"
-    },
-    {
       "club": "Weston-super-Mare",
       "code": "WSM",
       "short": "Weston-s-Mare",
@@ -913,15 +913,6 @@
       "title": "Report: Seagulls held at home to Billericay",
       "url": "https://wsmafc.co.uk/report-billericay-home-2627/",
       "published": "2026-12-16T08:45:53Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Buxton Away Saturday",
-      "url": "https://southportfc.net/buxton-away-saturday/",
-      "published": "2026-12-16T08:33:23Z"
     },
     {
       "club": "Maidstone United",
@@ -960,15 +951,6 @@
       "published": "2026-12-15T23:10:37Z"
     },
     {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Midweek Update With Cal",
-      "url": "https://southportfc.net/midweek-update-with-cal/",
-      "published": "2026-12-15T22:59:58Z"
-    },
-    {
       "club": "Torquay United",
       "code": "TOR",
       "short": "Torquay",
@@ -976,15 +958,6 @@
       "title": "REPORT: UNITED 2 – 3 DOVER ATHLETIC",
       "url": "https://torquayunited.com/report-united-2-3-dover-athletic/",
       "published": "2026-12-15T22:49:52Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Southport 5 Fulwood Amateur 1",
-      "url": "https://southportfc.net/southport-5-fulwood-amateur-1/",
-      "published": "2026-12-15T22:23:12Z"
     },
     {
       "club": "Dover Athletic",
@@ -1050,15 +1023,6 @@
       "published": "2026-12-15T19:00:32Z"
     },
     {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "Horsham Women 2 Hailsham Town Women 3",
-      "url": "https://www.horshamfc.co.uk/2026/12/15/horsham-women-2-hailsham-town-women-3/",
-      "published": "2026-12-15T18:41:13Z"
-    },
-    {
       "club": "Hereford",
       "code": "HER",
       "short": "Hereford",
@@ -1066,15 +1030,6 @@
       "title": "NEWS | Bulls Bring Festive Cheer to Children’s Ward",
       "url": "https://herefordfc.co.uk/2026/12/news-bulls-bring-festive-cheer-to-childrens-ward/",
       "published": "2026-12-15T18:39:47Z"
-    },
-    {
-      "club": "Gateshead",
-      "code": "GAT",
-      "short": "Gateshead",
-      "domain": "gateshead-fc.com",
-      "title": "Lucas Lowery joins Whitby Town on one-month loan",
-      "url": "https://gateshead-fc.com/lucas-lowery-joins-whitby-town-on-one-month-loan/",
-      "published": "2026-12-15T18:30:04Z"
     },
     {
       "club": "Southend United",
@@ -1122,15 +1077,6 @@
       "published": "2026-12-15T17:09:29Z"
     },
     {
-      "club": "Gateshead",
-      "code": "GAT",
-      "short": "Gateshead",
-      "domain": "gateshead-fc.com",
-      "title": "Sherwoods Motor Group joins Gateshead FC as Official Automotive Partner",
-      "url": "https://gateshead-fc.com/sherwoods-motor-group-joins-gateshead-fc-as-official-automotive-partner/",
-      "published": "2026-12-15T17:00:43Z"
-    },
-    {
       "club": "Southend United",
       "code": "SOU",
       "short": "Southend",
@@ -1165,15 +1111,6 @@
       "title": "LIMITED TICKETS REMAIN FOR BOXING DAY",
       "url": "https://macclesfieldfc.com/latest-news/limited-tickets-remain-for-boxing-day/",
       "published": "2026-12-15T16:00:16Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Alfie Cunningham",
-      "url": "https://southportfc.net/alfie-cunningham/",
-      "published": "2026-12-15T16:00:00Z"
     },
     {
       "club": "Spennymoor Town",
@@ -1219,15 +1156,6 @@
       "title": "Ticket Details: Southport (A)",
       "url": "https://chesterfc.com/12/15/ticket-details-southport-a/",
       "published": "2026-12-15T14:44:18Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Marine Tickets Update",
-      "url": "https://southportfc.net/marine-tickets-update/",
-      "published": "2026-12-15T14:38:40Z"
     },
     {
       "club": "Carlisle United",
@@ -1383,15 +1311,6 @@
       "published": "2026-12-15T09:55:29Z"
     },
     {
-      "club": "Gateshead",
-      "code": "GAT",
-      "short": "Gateshead",
-      "domain": "gateshead-fc.com",
-      "title": "TICKET INFO | Carlisle United (H)",
-      "url": "https://gateshead-fc.com/ticket-info-carlisle-united-h-2/",
-      "published": "2026-12-15T09:46:36Z"
-    },
-    {
       "club": "Kidderminster Harriers",
       "code": "KID",
       "short": "Kidderminster",
@@ -1446,24 +1365,6 @@
       "published": "2026-12-14T23:10:20Z"
     },
     {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "‘El Vespico’ ends in Hornets victory",
-      "url": "https://www.horshamfc.co.uk/2026/12/14/el-vespico-ends-in-hornets-victory/",
-      "published": "2026-12-14T23:02:01Z"
-    },
-    {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "Youth roundup, Sunday 13 December",
-      "url": "https://www.horshamfc.co.uk/2026/12/14/youth-roundup-sunday-13-december/",
-      "published": "2026-12-14T22:33:00Z"
-    },
-    {
       "club": "Ebbsfleet United",
       "code": "EBB",
       "short": "Ebbsfleet",
@@ -1480,6 +1381,105 @@
       "title": "Seagulls Radio available for Billericay clash",
       "url": "https://wsmafc.co.uk/seagulls-radio-available-for-billericay-clash/",
       "published": "2026-12-14T21:45:20Z"
+    },
+    {
+      "club": "Bath City",
+      "code": "BAT",
+      "short": "Bath",
+      "domain": "bathcityfc.com",
+      "title": "City in Action – Portishead Ladies Reserves (H) – SW Regional WFL Div 1 Central",
+      "url": "https://www.bathcity.com/city-in-action-portishead-ladies-reserves-h-sw-regional-wfl-div-1-central/",
+      "published": "2026-12-14T20:12:03Z"
+    },
+    {
+      "club": "Boreham Wood",
+      "code": "BHW",
+      "short": "Boreham Wood",
+      "domain": "borehamwoodfootballclub.co.uk",
+      "title": "Thank you, Conor Wilkinson.",
+      "url": "https://www.borehamwoodfootballclub.co.uk/thank-you-conor-wilkinson/",
+      "published": "2026-12-14T20:00:14Z"
+    },
+    {
+      "club": "Weston-super-Mare",
+      "code": "WSM",
+      "short": "Weston-s-Mare",
+      "domain": "wsmafc.co.uk",
+      "title": "Supporters’ Information: Vs Billericay Town (H)",
+      "url": "https://wsmafc.co.uk/fan-info-billericay-home-2627/",
+      "published": "2026-12-14T19:25:28Z"
+    },
+    {
+      "club": "Boreham Wood",
+      "code": "BHW",
+      "short": "Boreham Wood",
+      "domain": "borehamwoodfootballclub.co.uk",
+      "title": "Thank you, Jay Bird.",
+      "url": "https://www.borehamwoodfootballclub.co.uk/thank-you-jay-bird/",
+      "published": "2026-12-14T19:00:37Z"
+    },
+    {
+      "club": "Alfreton Town",
+      "code": "ALF",
+      "short": "Alfreton",
+      "domain": "alfretontownfootballclub.com",
+      "title": "Alfreton Town Supporters Association to Launch Bucket Collection Appeal on Saturday at Lancaster City Game",
+      "url": "https://alfretontownfootballclub.com/2026/12/14/alfreton-town-supporters-association-to-launch-bucket-collection-appeal-on-saturday-at-lancaster-city-game/",
+      "published": "2026-12-14T18:25:16Z"
+    },
+    {
+      "club": "Forest Green Rovers",
+      "code": "FGR",
+      "short": "Forest Green",
+      "domain": "fgr.co.uk",
+      "title": "Barrow Update",
+      "url": "https://www.fgr.co.uk/news/barrow-update/",
+      "published": "2026-12-14T18:00:00Z"
+    },
+    {
+      "club": "Weston-super-Mare",
+      "code": "WSM",
+      "short": "Weston-s-Mare",
+      "domain": "wsmafc.co.uk",
+      "title": "Weston Women vs Bath City Postponed",
+      "url": "https://wsmafc.co.uk/wsm-afc-women-vs-bath-city-postponed-%e2%9d%8c/",
+      "published": "2026-12-14T17:42:56Z"
+    },
+    {
+      "club": "Worthing",
+      "code": "WOR",
+      "short": "Worthing",
+      "domain": "worthingfc.com",
+      "title": "Report: Hammersmith 4-0 Worthing Women",
+      "url": "https://worthingfc.com/2026/12/report-hammersmith-fc-women-4-0-worthing-fc-women/",
+      "published": "2026-12-14T17:17:19Z"
+    },
+    {
+      "club": "Worthing",
+      "code": "WOR",
+      "short": "Worthing",
+      "domain": "worthingfc.com",
+      "title": "England Colleges Call-Up for Christo",
+      "url": "https://worthingfc.com/2026/12/england-colleges-call-up-for-christo/",
+      "published": "2026-12-14T16:44:13Z"
+    },
+    {
+      "club": "Forest Green Rovers",
+      "code": "FGR",
+      "short": "Forest Green",
+      "domain": "fgr.co.uk",
+      "title": "First Word | Rico Browne",
+      "url": "https://www.fgr.co.uk/news/first-word-rico-browne/",
+      "published": "2026-12-14T16:44:00Z"
+    },
+    {
+      "club": "Truro City",
+      "code": "TRU",
+      "short": "Truro",
+      "domain": "trurocity.co.uk",
+      "title": "FA Trophy Fourth Round Draw: Dover Athletic (a)",
+      "url": "https://trurocity.co.uk/2026/12/fa-trophy-fourth-round-draw-dover-athletic-a/",
+      "published": "2026-12-14T16:15:33Z"
     }
   ]
 }
