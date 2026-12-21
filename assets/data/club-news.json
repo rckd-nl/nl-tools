@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-20T22:22:55Z",
+  "generatedAt": "2026-12-21T01:36:17Z",
   "maxItems": 100,
   "sources": [
     {
@@ -70,10 +70,10 @@
     {
       "club": "FC Halifax Town",
       "domain": "fchalifaxtown.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "feed": "https://fchalifaxtown.com/feed/",
+      "ok": true,
+      "count": 1,
+      "error": ""
     },
     {
       "club": "Forest Green Rovers",
@@ -86,10 +86,10 @@
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://gateshead-fc.com/feed/",
+      "ok": true,
+      "count": 12,
+      "error": ""
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.wealdstonefc.com/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Woking",
@@ -249,7 +249,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 202"
+      "error": "HTTP 404"
     },
     {
       "club": "Curzon Ashton",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.southshieldsfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://southportfc.net/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://dwfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Dover Athletic",
@@ -510,10 +510,10 @@
     {
       "club": "Horsham",
       "domain": "horshamfc.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 202"
+      "feed": "https://www.horshamfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Maidenhead United",
@@ -654,6 +654,15 @@
       "published": "2026-12-20T18:57:08Z"
     },
     {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "South Shields sit top of the league at Christmas",
+      "url": "https://www.southshieldsfc.co.uk/south-shields-sit-top-of-the-league-at-christmas/",
+      "published": "2026-12-20T18:54:03Z"
+    },
+    {
       "club": "Carlisle United",
       "code": "CAR",
       "short": "Carlisle",
@@ -670,6 +679,15 @@
       "title": "Match Highlights: Walton and Hersham",
       "url": "https://maidstoneunited.co.uk/12/20/match-highlights-walton-and-hersham/",
       "published": "2026-12-20T17:21:07Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "SSFC Women knocked out of County Cup by Park View",
+      "url": "https://www.southshieldsfc.co.uk/ssfc-women-knocked-out-of-county-cup-by-park-view/",
+      "published": "2026-12-20T17:15:24Z"
     },
     {
       "club": "Macclesfield",
@@ -780,6 +798,15 @@
       "published": "2026-12-20T13:20:24Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "SIGNED: Stones Add Trio In Time For Barrow Game",
+      "url": "https://www.wealdstonefc.com/signed-stones-add-trio-in-time-for-barrow-game/",
+      "published": "2026-12-20T13:00:46Z"
+    },
+    {
       "club": "AFC Telford United",
       "code": "TEL",
       "short": "Telford",
@@ -787,6 +814,15 @@
       "title": "Worksop Town (H): Match Report",
       "url": "https://telfordunited.com/news/2026/12/20/worksop-town-h-match-report",
       "published": "2026-12-20T12:02:29Z"
+    },
+    {
+      "club": "Horsham",
+      "code": "HRS",
+      "short": "Horsham",
+      "domain": "horshamfc.co.uk",
+      "title": "Salisbury 2 Horsham 3 – match report",
+      "url": "https://www.horshamfc.co.uk/2026/12/20/salisbury-2-horsham-3-match-report/",
+      "published": "2026-12-20T11:49:00Z"
     },
     {
       "club": "AFC Telford United",
@@ -814,6 +850,15 @@
       "title": "Match Report - Chester (H)",
       "url": "https://kltown.co.uk/news/2026/12/20/match-report-chester-h",
       "published": "2026-12-20T10:32:53Z"
+    },
+    {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Marine Away Boxing Day (Sold Out)",
+      "url": "https://southportfc.net/marine-away-boxing-day/",
+      "published": "2026-12-20T10:26:01Z"
     },
     {
       "club": "AFC Fylde",
@@ -1059,6 +1104,15 @@
       "published": "2026-12-19T20:22:26Z"
     },
     {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Post Match With Cal After Defeat In Buxton",
+      "url": "https://southportfc.net/post-match-with-cal-after-defeat-in-buxton/",
+      "published": "2026-12-19T20:15:44Z"
+    },
+    {
       "club": "Woking",
       "code": "WOK",
       "short": "Woking",
@@ -1093,6 +1147,15 @@
       "title": "🎤 𝗣𝗼𝘀𝘁-𝗠𝗮𝘁𝗰𝗵 | Gary Horgan on our match with Taunton",
       "url": "https://chippenhamtown.com/12/19/%f0%9f%8e%a4-%f0%9d%97%a3%f0%9d%97%bc%f0%9d%98%80%f0%9d%98%81-%f0%9d%97%a0%f0%9d%97%ae%f0%9d%98%81%f0%9d%97%b0%f0%9d%97%b5-gary-horgan-on-our-match-with-taunton/",
       "published": "2026-12-19T20:00:15Z"
+    },
+    {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Buxton 1 Southport 0",
+      "url": "https://southportfc.net/buxton-1-southport-0/",
+      "published": "2026-12-19T20:00:06Z"
     },
     {
       "club": "Altrincham",
@@ -1201,6 +1264,15 @@
       "title": "City enjoy early Festive cheer with three-goal win over Chertsey",
       "url": "https://www.bathcity.com/city-enjoy-early-festive-cheer-with-three-goal-win-over-chertsey/",
       "published": "2026-12-19T18:13:19Z"
+    },
+    {
+      "club": "Dorking Wanderers",
+      "code": "DOR",
+      "short": "Dorking",
+      "domain": "dorkingwanderers.com",
+      "title": "Match Report | Dorking Wanderers 1-4 Maidenhead United",
+      "url": "https://dwfc.co.uk/2026/12/match-report-dorking-wanderers-1-4-maidenhead-united/",
+      "published": "2026-12-19T18:03:22Z"
     },
     {
       "club": "Truro City",
@@ -1408,78 +1480,6 @@
       "title": "New Signing - Toby Chilvers",
       "url": "https://kltown.co.uk/news/2026/12/19/new-signing-toby-chilvers",
       "published": "2026-12-19T12:05:00Z"
-    },
-    {
-      "club": "King's Lynn Town",
-      "code": "KLT",
-      "short": "King's Lynn",
-      "domain": "kltown.co.uk",
-      "title": "New Signing - Tyler Williams",
-      "url": "https://kltown.co.uk/news/2026/12/19/new-signing-tyler-williams",
-      "published": "2026-12-19T12:00:00Z"
-    },
-    {
-      "club": "Dagenham & Redbridge",
-      "code": "DAG",
-      "short": "Dag & Red",
-      "domain": "daggers.co.uk",
-      "title": "Josh Gordon is a Dagger",
-      "url": "https://daggers.co.uk/josh-gordon-is-a-dagger/",
-      "published": "2026-12-19T12:00:00Z"
-    },
-    {
-      "club": "Carlisle United",
-      "code": "CAR",
-      "short": "Carlisle",
-      "domain": "carlisleunited.co.uk",
-      "title": "MIGUEL AZEEZ: “WE’RE HEADING IN THE RIGHT DIRECTION.”",
-      "url": "https://www.carlisleunited.co.uk/news/miguel-azeez-were-heading-right-direction",
-      "published": "2026-12-19T11:46:43Z"
-    },
-    {
-      "club": "Weston-super-Mare",
-      "code": "WSM",
-      "short": "Weston-s-Mare",
-      "domain": "wsmafc.co.uk",
-      "title": "“𝗪𝗲’𝗿𝗲 𝗱𝗲𝘀𝗽𝗲𝗿𝗮𝘁𝗲 𝘁𝗼 𝗱𝗲𝗹𝗶𝘃𝗲𝗿 𝗮 𝗴𝗼𝗼𝗱 𝗽𝗲𝗿𝗳𝗼𝗿𝗺𝗮𝗻𝗰𝗲” | Scott Rogers pre – Hampton & Richmond (A)",
-      "url": "https://wsmafc.co.uk/%f0%9d%97%aa%f0%9d%97%b2%f0%9d%97%bf%f0%9d%97%b2-%f0%9d%97%b1%f0%9d%97%b2%f0%9d%98%80%f0%9d%97%bd%f0%9d%97%b2%f0%9d%97%bf%f0%9d%97%ae%f0%9d%98%81%f0%9d%97%b2-%f0%9d%98%81%f0%9d%97%bc-%f0%9d%97%b1/",
-      "published": "2026-12-19T11:30:12Z"
-    },
-    {
-      "club": "Eastleigh",
-      "code": "EAS",
-      "short": "Eastleigh",
-      "domain": "eastleighfc.com",
-      "title": "Preview: Woking vs Eastleigh",
-      "url": "https://eastleighfc.com/2026/12/preview-woking-vs-eastleigh-2/",
-      "published": "2026-12-19T10:47:59Z"
-    },
-    {
-      "club": "Woking",
-      "code": "WOK",
-      "short": "Woking",
-      "domain": "wokingfc.co.uk",
-      "title": "Shadrach Ogie on facing Eastleigh tomorrow",
-      "url": "https://wokingfc.co.uk/12/19/shadrach-ogie-on-facing-eastleigh-tomorrow/",
-      "published": "2026-12-19T10:40:53Z"
-    },
-    {
-      "club": "Woking",
-      "code": "WOK",
-      "short": "Woking",
-      "domain": "wokingfc.co.uk",
-      "title": "Craig Ross previews home fixture against Eastleigh",
-      "url": "https://wokingfc.co.uk/12/19/craig-ross-previews-home-fixture-against-eastleigh/",
-      "published": "2026-12-19T10:39:23Z"
-    },
-    {
-      "club": "Dagenham & Redbridge",
-      "code": "DAG",
-      "short": "Dag & Red",
-      "domain": "daggers.co.uk",
-      "title": "Match Postponed: Farnham Town (A)",
-      "url": "https://daggers.co.uk/match-postponed-farnham-town-a/",
-      "published": "2026-12-19T10:14:56Z"
     }
   ]
 }
