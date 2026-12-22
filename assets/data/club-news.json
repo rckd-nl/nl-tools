@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-22T00:34:21Z",
+  "generatedAt": "2026-12-22T07:05:58Z",
   "maxItems": 100,
   "sources": [
     {
@@ -70,10 +70,10 @@
     {
       "club": "FC Halifax Town",
       "domain": "fchalifaxtown.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "feed": "https://fchalifaxtown.com/feed/",
+      "ok": true,
+      "count": 1,
+      "error": ""
     },
     {
       "club": "Forest Green Rovers",
@@ -86,10 +86,10 @@
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://gateshead-fc.com/feed/",
+      "ok": true,
+      "count": 12,
+      "error": ""
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.wealdstonefc.com/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Woking",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.southshieldsfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://southportfc.net/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://dwfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Dover Athletic",
@@ -672,6 +672,15 @@
       "published": "2026-12-21T16:59:39Z"
     },
     {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "Sam Ashford departs",
+      "url": "https://www.southshieldsfc.co.uk/sam-ashford-departs/",
+      "published": "2026-12-21T16:59:25Z"
+    },
+    {
       "club": "Carlisle United",
       "code": "CAR",
       "short": "Carlisle",
@@ -843,6 +852,15 @@
       "published": "2026-12-21T12:31:48Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "EXTENDED HIGHLIGHTS: Wealdstone 1-1 Barrow",
+      "url": "https://www.wealdstonefc.com/extended-highlights-wealdstone-1-1-barrow/",
+      "published": "2026-12-21T12:11:00Z"
+    },
+    {
       "club": "Slough Town",
       "code": "SLO",
       "short": "Slough",
@@ -924,6 +942,15 @@
       "published": "2026-12-21T10:00:53Z"
     },
     {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Finlay Armstrong",
+      "url": "https://southportfc.net/finlay-armstrong/",
+      "published": "2026-12-21T10:00:38Z"
+    },
+    {
       "club": "Woking",
       "code": "WOK",
       "short": "Woking",
@@ -969,6 +996,15 @@
       "published": "2026-12-21T09:00:23Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "REACTION: “I Want A Clear Pathway” – Muskwe Hopes To Make Up For Time Lost To Injury",
+      "url": "https://www.wealdstonefc.com/reaction-i-want-a-clear-pathway-muskwe-hopes-to-make-up-for-time-lost-to-injury/",
+      "published": "2026-12-21T08:45:37Z"
+    },
+    {
       "club": "Dover Athletic",
       "code": "DOV",
       "short": "Dover",
@@ -1003,6 +1039,15 @@
       "title": "Gallery: Harrogate Town (H)",
       "url": "https://hornchurchfc.com/gallery-harrogate-town-h/",
       "published": "2026-12-21T06:49:42Z"
+    },
+    {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "VIDEO REACTION: “Bitterly Disappointed” – Waddock Feels Players Deserved More After Energetic Barrow Performance",
+      "url": "https://www.wealdstonefc.com/video-reaction-bitterly-disappointed-waddock-feels-players-deserved-more-after-energetic-barrow-performance/",
+      "published": "2026-12-20T21:21:36Z"
     },
     {
       "club": "Leamington",
@@ -1068,6 +1113,51 @@
       "published": "2026-12-20T19:30:27Z"
     },
     {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "GOALS | Park View AFC Women 5-1 South Shields Women | DCFA Women’s Challenge Cup",
+      "url": "https://www.southshieldsfc.co.uk/goals-park-view-afc-women-5-1-south-shields-women-dcfa-womens-challenge-cup/",
+      "published": "2026-12-20T19:15:02Z"
+    },
+    {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "MATCH REPORT: Wealdstone 1-1 Barrow",
+      "url": "https://www.wealdstonefc.com/match-report-wealdstone-1-1-barrow/",
+      "published": "2026-12-20T19:11:32Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "💬 “The boys delivered” MIKE WILLIAMSON POST MATCH CHORLEY (A)",
+      "url": "https://www.southshieldsfc.co.uk/%f0%9f%92%ac-the-boys-delivered-mike-williamson-post-match-chorley-a/",
+      "published": "2026-12-20T19:03:22Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "HIGHLIGHTS | Chorley FC 2-3 South Shields FC | Enterprise National League North",
+      "url": "https://www.southshieldsfc.co.uk/highlights-chorley-fc-2-3-south-shields-fc-enterprise-national-league-north/",
+      "published": "2026-12-20T19:02:57Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "GOALS | Chorley FC 2-3 South Shields FC | Enterprise National League North",
+      "url": "https://www.southshieldsfc.co.uk/goals-chorley-fc-2-3-south-shields-fc-enterprise-national-league-north/",
+      "published": "2026-12-20T19:02:54Z"
+    },
+    {
       "club": "Carlisle United",
       "code": "CAR",
       "short": "Carlisle",
@@ -1075,6 +1165,15 @@
       "title": "MATCH REPORT: CARLISLE UNITED 3-2 ALDERSHOT TOWN",
       "url": "https://www.carlisleunited.co.uk/news/match-report-carlisle-united-3-2-aldershot-town",
       "published": "2026-12-20T18:57:08Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "South Shields sit top of the league at Christmas",
+      "url": "https://www.southshieldsfc.co.uk/south-shields-sit-top-of-the-league-at-christmas/",
+      "published": "2026-12-20T18:54:03Z"
     },
     {
       "club": "Carlisle United",
@@ -1093,6 +1192,15 @@
       "title": "Match Highlights: Walton and Hersham",
       "url": "https://maidstoneunited.co.uk/12/20/match-highlights-walton-and-hersham/",
       "published": "2026-12-20T17:21:07Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "SSFC Women knocked out of County Cup by Park View",
+      "url": "https://www.southshieldsfc.co.uk/ssfc-women-knocked-out-of-county-cup-by-park-view/",
+      "published": "2026-12-20T17:15:24Z"
     },
     {
       "club": "Macclesfield",
@@ -1203,6 +1311,15 @@
       "published": "2026-12-20T13:20:24Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "SIGNED: Stones Add Trio In Time For Barrow Game",
+      "url": "https://www.wealdstonefc.com/signed-stones-add-trio-in-time-for-barrow-game/",
+      "published": "2026-12-20T13:00:46Z"
+    },
+    {
       "club": "AFC Telford United",
       "code": "TEL",
       "short": "Telford",
@@ -1246,6 +1363,15 @@
       "title": "Match Report - Chester (H)",
       "url": "https://kltown.co.uk/news/2026/12/20/match-report-chester-h",
       "published": "2026-12-20T10:32:53Z"
+    },
+    {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Marine Away Boxing Day (Sold Out)",
+      "url": "https://southportfc.net/marine-away-boxing-day/",
+      "published": "2026-12-20T10:26:01Z"
     },
     {
       "club": "AFC Fylde",
@@ -1354,132 +1480,6 @@
       "title": "Highlights: Sutton United 1-2 Harriers",
       "url": "https://harriers.co.uk/news/2026/12/19/highlights-sutton-united-1-2-harriers",
       "published": "2026-12-19T22:26:17Z"
-    },
-    {
-      "club": "Worthing",
-      "code": "WOR",
-      "short": "Worthing",
-      "domain": "worthingfc.com",
-      "title": "Highlights: Worthing FC 1-0 Gateshead",
-      "url": "https://worthingfc.com/2026/12/highlights-worthing-fc-1-0-gateshead/",
-      "published": "2026-12-19T22:15:00Z"
-    },
-    {
-      "club": "Altrincham",
-      "code": "ALT",
-      "short": "Altrincham",
-      "domain": "altrinchamfc.com",
-      "title": "Alty TV Post-Match | Alty 1 Boreham Wood 0",
-      "url": "https://altrinchamfc.com/blogs/news/alty-tv-post-match-alty-1-boreham-wood-0",
-      "published": "2026-12-19T22:10:56Z"
-    },
-    {
-      "club": "Weston-super-Mare",
-      "code": "WSM",
-      "short": "Weston-s-Mare",
-      "domain": "wsmafc.co.uk",
-      "title": "“𝗧𝗵𝗮𝘁 𝗼𝗻𝗲’𝘀 𝗳𝗼𝗿 𝘁𝗵𝗲 𝘀𝘂𝗽𝗽𝗼𝗿𝘁𝗲𝗿𝘀” | Scott Rogers post – Hampton & Richmond (A)",
-      "url": "https://wsmafc.co.uk/%f0%9d%97%a7%f0%9d%97%b5%f0%9d%97%ae%f0%9d%98%81-%f0%9d%97%bc%f0%9d%97%bb%f0%9d%97%b2%f0%9d%98%80-%f0%9d%97%b3%f0%9d%97%bc%f0%9d%97%bf-%f0%9d%98%81%f0%9d%97%b5%f0%9d%97%b2-%f0%9d%98%80%f0%9d%98%82/",
-      "published": "2026-12-19T22:02:58Z"
-    },
-    {
-      "club": "Forest Green Rovers",
-      "code": "FGR",
-      "short": "Forest Green",
-      "domain": "fgr.co.uk",
-      "title": "Match Report | FGR 1-1 Scunthorpe United",
-      "url": "https://www.fgr.co.uk/news/match-report-scunthorpe-h-2627/",
-      "published": "2026-12-19T22:00:00Z"
-    },
-    {
-      "club": "Worthing",
-      "code": "WOR",
-      "short": "Worthing",
-      "domain": "worthingfc.com",
-      "title": "Clucas: “Delighted to get on the scoresheet.” | Gateshead Reaction",
-      "url": "https://worthingfc.com/2026/12/clucas-delighted-to-get-on-the-scoresheet-gateshead-reaction/",
-      "published": "2026-12-19T21:31:33Z"
-    },
-    {
-      "club": "Spennymoor Town",
-      "code": "SPE",
-      "short": "Spennymoor",
-      "domain": "spennymoortownfc.co.uk",
-      "title": "Report: Merthyr Town 2-2 Moors",
-      "url": "https://spennymoortownfc.co.uk/2026/12/19/report-merthyr-2-2-moors/",
-      "published": "2026-12-19T21:16:54Z"
-    },
-    {
-      "club": "Radcliffe",
-      "code": "RAD",
-      "short": "Radcliffe",
-      "domain": "radcliffefc.com",
-      "title": "Macclesfield (H) Post-Match Reaction | Danny Greenfield",
-      "url": "https://radcliffefc.com/macclesfield-h-post-match-reaction-danny-greenfield/",
-      "published": "2026-12-19T21:10:34Z"
-    },
-    {
-      "club": "Worthing",
-      "code": "WOR",
-      "short": "Worthing",
-      "domain": "worthingfc.com",
-      "title": "Hinshelwood: “The endeavour and work rate was there throughout.” | Gateshead FC Reaction",
-      "url": "https://worthingfc.com/2026/12/hinshelwood-the-endeavour-and-work-rate-was-there-throughout-gateshead-fc-reaction/",
-      "published": "2026-12-19T21:10:26Z"
-    },
-    {
-      "club": "Torquay United",
-      "code": "TOR",
-      "short": "Torquay",
-      "domain": "torquayunited.com",
-      "title": "Darren Way | Tonbridge Angels (H) | Post-Match",
-      "url": "https://torquayunited.com/darren-way-tonbridge-angels-h-post-match/",
-      "published": "2026-12-19T21:09:31Z"
-    },
-    {
-      "club": "Radcliffe",
-      "code": "RAD",
-      "short": "Radcliffe",
-      "domain": "radcliffefc.com",
-      "title": "Macclesfield (H) Post-Match Reaction | Grant Shenton",
-      "url": "https://radcliffefc.com/macclesfield-h-post-match-reaction-grant-shenton/",
-      "published": "2026-12-19T21:06:09Z"
-    },
-    {
-      "club": "Farnborough",
-      "code": "FAB",
-      "short": "Farnborough",
-      "domain": "farnboroughfc.co.uk",
-      "title": "Spencer Day Post Hemel Hempstead Town (A)",
-      "url": "https://farnboroughfc.co.uk/2026/12/spencer-day-post-hemel-hempstead-town-a-3/",
-      "published": "2026-12-19T21:00:52Z"
-    },
-    {
-      "club": "Ebbsfleet United",
-      "code": "EBB",
-      "short": "Ebbsfleet",
-      "domain": "ebbsfleetunited.co.uk",
-      "title": "Folkestone Invicta 0-5 Fleet",
-      "url": "https://ebbsfleetunited.co.uk/folkestone-invicta-0-5-fleet/",
-      "published": "2026-12-19T20:58:17Z"
-    },
-    {
-      "club": "Worthing",
-      "code": "WOR",
-      "short": "Worthing",
-      "domain": "worthingfc.com",
-      "title": "Match Report: Worthing FC 1-0 Gateshead FC",
-      "url": "https://worthingfc.com/2026/12/match-report-worthing-fc-1-0-gateshead-fc/",
-      "published": "2026-12-19T20:29:58Z"
-    },
-    {
-      "club": "Eastleigh",
-      "code": "EAS",
-      "short": "Eastleigh",
-      "domain": "eastleighfc.com",
-      "title": "Highlights: Woking 4-2 Eastleigh",
-      "url": "https://eastleighfc.com/2026/12/highlights-woking-4-2-eastleigh/",
-      "published": "2026-12-19T20:29:44Z"
     }
   ]
 }
