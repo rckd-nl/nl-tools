@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-23T01:24:59Z",
+  "generatedAt": "2026-12-23T07:54:05Z",
   "maxItems": 100,
   "sources": [
     {
@@ -70,10 +70,10 @@
     {
       "club": "FC Halifax Town",
       "domain": "fchalifaxtown.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "feed": "https://fchalifaxtown.com/feed/",
+      "ok": true,
+      "count": 1,
+      "error": ""
     },
     {
       "club": "Forest Green Rovers",
@@ -86,10 +86,10 @@
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://gateshead-fc.com/feed/",
+      "ok": true,
+      "count": 12,
+      "error": ""
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.wealdstonefc.com/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Woking",
@@ -249,7 +249,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 202"
+      "error": "HTTP 404"
     },
     {
       "club": "Curzon Ashton",
@@ -310,10 +310,10 @@
     {
       "club": "Marine",
       "domain": "marinefc.com",
-      "feed": "https://marinefc.com/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
     },
     {
       "club": "Merthyr Town",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://www.southshieldsfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://southportfc.net/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 415"
+      "feed": "https://dwfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Dover Athletic",
@@ -510,10 +510,10 @@
     {
       "club": "Horsham",
       "domain": "horshamfc.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 202"
+      "feed": "https://www.horshamfc.co.uk/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Maidenhead United",
@@ -581,6 +581,24 @@
     }
   ],
   "items": [
+    {
+      "club": "Maidstone United",
+      "code": "MSU",
+      "short": "Maidstone",
+      "domain": "maidstoneunited.co.uk",
+      "title": "Key info: Billericay Town",
+      "url": "https://maidstoneunited.co.uk/12/23/key-info-billericay-town/",
+      "published": "2026-12-23T07:30:18Z"
+    },
+    {
+      "club": "Horsham",
+      "code": "HRS",
+      "short": "Horsham",
+      "domain": "horshamfc.co.uk",
+      "title": "Dorking Wanderers v Horsham – match preview",
+      "url": "https://www.horshamfc.co.uk/2026/12/22/dorking-wanderers-v-horsham-match-preview-2/",
+      "published": "2026-12-22T22:39:37Z"
+    },
     {
       "club": "Woking",
       "code": "WOK",
@@ -715,6 +733,15 @@
       "title": "Six-point deduction to be imposed on Fleet",
       "url": "https://ebbsfleetunited.co.uk/six-point-deduction-to-be-imposed-on-fleet/",
       "published": "2026-12-22T15:59:28Z"
+    },
+    {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "CHRISTMAS AT THE VALE: Join Us For This Week’s Two Festive Fixtures",
+      "url": "https://www.wealdstonefc.com/christmas-at-the-vale-join-us-for-two-festive-fixtures/",
+      "published": "2026-12-22T15:48:16Z"
     },
     {
       "club": "Altrincham",
@@ -879,6 +906,15 @@
       "published": "2026-12-22T10:32:13Z"
     },
     {
+      "club": "Gateshead",
+      "code": "GAT",
+      "short": "Gateshead",
+      "domain": "gateshead-fc.com",
+      "title": "TICKET INFO | AFC Fylde (A)",
+      "url": "https://gateshead-fc.com/ticket-info-afc-fylde-a/",
+      "published": "2026-12-22T10:30:47Z"
+    },
+    {
       "club": "Leamington",
       "code": "LEA",
       "short": "Leamington",
@@ -931,6 +967,24 @@
       "title": "Up Next: Folkestone Invicta vs Dover Athletic",
       "url": "https://doverathletic.com/news/up-next-folkestone-invicta-vs-dover-athletic-2/",
       "published": "2026-12-22T09:02:33Z"
+    },
+    {
+      "club": "Horsham",
+      "code": "HRS",
+      "short": "Horsham",
+      "domain": "horshamfc.co.uk",
+      "title": "Worthing cup tie date confirmed",
+      "url": "https://www.horshamfc.co.uk/2026/12/22/worthing-cup-tie-date-confirmed/",
+      "published": "2026-12-22T08:51:43Z"
+    },
+    {
+      "club": "Horsham",
+      "code": "HRS",
+      "short": "Horsham",
+      "domain": "horshamfc.co.uk",
+      "title": "U18s top of two trees!",
+      "url": "https://www.horshamfc.co.uk/2026/12/21/u18s-top-of-two-trees/",
+      "published": "2026-12-21T22:42:24Z"
     },
     {
       "club": "Radcliffe",
@@ -1012,6 +1066,15 @@
       "title": "Ticket Details: Macclesfield (A)",
       "url": "https://chesterfc.com/12/21/macclesfield-a/",
       "published": "2026-12-21T16:59:39Z"
+    },
+    {
+      "club": "South Shields",
+      "code": "SSH",
+      "short": "South Shields",
+      "domain": "southshieldsfc.co.uk",
+      "title": "Sam Ashford departs",
+      "url": "https://www.southshieldsfc.co.uk/sam-ashford-departs/",
+      "published": "2026-12-21T16:59:25Z"
     },
     {
       "club": "Carlisle United",
@@ -1185,6 +1248,15 @@
       "published": "2026-12-21T12:31:48Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "EXTENDED HIGHLIGHTS: Wealdstone 1-1 Barrow",
+      "url": "https://www.wealdstonefc.com/extended-highlights-wealdstone-1-1-barrow/",
+      "published": "2026-12-21T12:11:00Z"
+    },
+    {
       "club": "Slough Town",
       "code": "SLO",
       "short": "Slough",
@@ -1284,6 +1356,15 @@
       "published": "2026-12-21T10:00:53Z"
     },
     {
+      "club": "Southport",
+      "code": "SPT",
+      "short": "Southport",
+      "domain": "southportfc.net",
+      "title": "Finlay Armstrong",
+      "url": "https://southportfc.net/finlay-armstrong/",
+      "published": "2026-12-21T10:00:38Z"
+    },
+    {
       "club": "Woking",
       "code": "WOK",
       "short": "Woking",
@@ -1327,6 +1408,15 @@
       "title": "Truro City vs Chelmsford City – Commercial Gallery",
       "url": "https://trurocity.co.uk/2026/12/truro-city-vs-chelmsford-city-commercial-gallery/",
       "published": "2026-12-21T09:00:23Z"
+    },
+    {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "REACTION: “I Want A Clear Pathway” – Muskwe Hopes To Make Up For Time Lost To Injury",
+      "url": "https://www.wealdstonefc.com/reaction-i-want-a-clear-pathway-muskwe-hopes-to-make-up-for-time-lost-to-injury/",
+      "published": "2026-12-21T08:45:37Z"
     },
     {
       "club": "Dover Athletic",
@@ -1374,6 +1464,15 @@
       "published": "2026-12-21T06:49:42Z"
     },
     {
+      "club": "Wealdstone",
+      "code": "WEA",
+      "short": "Wealdstone",
+      "domain": "wealdstone-fc.com",
+      "title": "VIDEO REACTION: “Bitterly Disappointed” – Waddock Feels Players Deserved More After Energetic Barrow Performance",
+      "url": "https://www.wealdstonefc.com/video-reaction-bitterly-disappointed-waddock-feels-players-deserved-more-after-energetic-barrow-performance/",
+      "published": "2026-12-20T21:21:36Z"
+    },
+    {
       "club": "Leamington",
       "code": "LEA",
       "short": "Leamington",
@@ -1381,105 +1480,6 @@
       "title": "Narrow defeat deepens Brakes' gloom",
       "url": "https://leamingtonfc.co.uk/news/2026/12/20/narrow-defeat-deepens-brakes-gloom",
       "published": "2026-12-20T20:46:36Z"
-    },
-    {
-      "club": "Carlisle United",
-      "code": "CAR",
-      "short": "Carlisle",
-      "domain": "carlisleunited.co.uk",
-      "title": "HARVEY BUNKER: \"WE'VE GOT TO TAKE IT GAME BY GAME.\"",
-      "url": "https://www.carlisleunited.co.uk/news/harvey-bunker-weve-got-take-it-game-game",
-      "published": "2026-12-20T20:11:57Z"
-    },
-    {
-      "club": "Altrincham",
-      "code": "ALT",
-      "short": "Altrincham",
-      "domain": "altrinchamfc.com",
-      "title": "Robins Lose Narrowly Despite Super Stephens",
-      "url": "https://altrinchamfc.com/blogs/news/robins-lose-narrowly-despite-super-stephens",
-      "published": "2026-12-20T20:07:19Z"
-    },
-    {
-      "club": "Chester",
-      "code": "CHE",
-      "short": "Chester",
-      "domain": "chesterfc.com",
-      "title": "Behind the Seals: King’s Lynn Town (A)",
-      "url": "https://chesterfc.com/12/20/behind-the-seals-kings-lynn-town-a/",
-      "published": "2026-12-20T20:06:35Z"
-    },
-    {
-      "club": "Carlisle United",
-      "code": "CAR",
-      "short": "Carlisle",
-      "domain": "carlisleunited.co.uk",
-      "title": "ROB ELLIOT: \"WE'RE THIRD IN THE LEAGUE GOING INTO CHRISTMAS.\"",
-      "url": "https://www.carlisleunited.co.uk/news/rob-elliot-were-third-league-going-christmas",
-      "published": "2026-12-20T20:06:09Z"
-    },
-    {
-      "club": "Weston-super-Mare",
-      "code": "WSM",
-      "short": "Weston-s-Mare",
-      "domain": "wsmafc.co.uk",
-      "title": "Loan Watch: Watts-Barciela’s Dorchester side table-toppers at Christmas, Green makes Posset debut",
-      "url": "https://wsmafc.co.uk/loan-watch-191226/",
-      "published": "2026-12-20T19:41:38Z"
-    },
-    {
-      "club": "Hereford",
-      "code": "HER",
-      "short": "Hereford",
-      "domain": "herefordfc.co.uk",
-      "title": "REACTION | Scorer Waldron Discusses Marine Setback",
-      "url": "https://herefordfc.co.uk/2026/12/reaction-scorer-waldron-discusses-marine-setback/",
-      "published": "2026-12-20T19:30:27Z"
-    },
-    {
-      "club": "Carlisle United",
-      "code": "CAR",
-      "short": "Carlisle",
-      "domain": "carlisleunited.co.uk",
-      "title": "MATCH REPORT: CARLISLE UNITED 3-2 ALDERSHOT TOWN",
-      "url": "https://www.carlisleunited.co.uk/news/match-report-carlisle-united-3-2-aldershot-town",
-      "published": "2026-12-20T18:57:08Z"
-    },
-    {
-      "club": "Carlisle United",
-      "code": "CAR",
-      "short": "Carlisle",
-      "domain": "carlisleunited.co.uk",
-      "title": "WINNERS HOUR NOW LIVE!",
-      "url": "https://www.carlisleunited.co.uk/news/winners-hour-now-live-15",
-      "published": "2026-12-20T17:52:22Z"
-    },
-    {
-      "club": "Maidstone United",
-      "code": "MSU",
-      "short": "Maidstone",
-      "domain": "maidstoneunited.co.uk",
-      "title": "Match Highlights: Walton and Hersham",
-      "url": "https://maidstoneunited.co.uk/12/20/match-highlights-walton-and-hersham/",
-      "published": "2026-12-20T17:21:07Z"
-    },
-    {
-      "club": "Macclesfield",
-      "code": "MAC",
-      "short": "Macclesfield",
-      "domain": "macclesfieldfc.com",
-      "title": "SILKMEN FAN CAM: RADCLIFFE (A)",
-      "url": "https://macclesfieldfc.com/latest-news/silkmen-fan-cam-radcliffe-a-2/",
-      "published": "2026-12-20T17:00:42Z"
-    },
-    {
-      "club": "Weston-super-Mare",
-      "code": "WSM",
-      "short": "Weston-s-Mare",
-      "domain": "wsmafc.co.uk",
-      "title": "Salisbury match tickets available to buy online",
-      "url": "https://wsmafc.co.uk/salisbury-match-tickets-available-to-buy-online/",
-      "published": "2026-12-20T16:45:22Z"
     }
   ]
 }
