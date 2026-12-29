@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-29T02:26:05Z",
+  "generatedAt": "2026-12-29T10:04:47Z",
   "maxItems": 100,
   "sources": [
     {
@@ -329,7 +329,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     {
       "club": "Peterborough Sports",
@@ -470,10 +470,10 @@
     {
       "club": "Enfield Town",
       "domain": "enfieldtownfootballclub.co.uk",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "SSLError: HTTPSConnectionPool(host='enfieldtownfootballclub.co.uk', port=443): Max retries exceeded with url: /news/feed/ (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)')))"
+      "feed": "https://etfc.london/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Farnborough",
@@ -581,6 +581,51 @@
     }
   ],
   "items": [
+    {
+      "club": "Chippenham Town",
+      "code": "CHI",
+      "short": "Chippenham",
+      "domain": "chippenhamtown.com",
+      "title": "Week 16 Review – Bluebirds Pontoon",
+      "url": "https://chippenhamtown.com/12/29/week-16-review-bluebirds-pontoon/",
+      "published": "2026-12-29T10:00:55Z"
+    },
+    {
+      "club": "Yeovil Town",
+      "code": "YEO",
+      "short": "Yeovil",
+      "domain": "ytfc.net",
+      "title": "Match Report: Woking 2-1 Yeovil Town",
+      "url": "https://ytfc.net/2026/12/match-report-woking-2-1-yeovil-town/",
+      "published": "2026-12-29T08:57:03Z"
+    },
+    {
+      "club": "Maidstone United",
+      "code": "MSU",
+      "short": "Maidstone",
+      "domain": "maidstoneunited.co.uk",
+      "title": "U23 fixtures for January",
+      "url": "https://maidstoneunited.co.uk/12/29/u23-fixtures-for-january/",
+      "published": "2026-12-29T08:30:16Z"
+    },
+    {
+      "club": "Altrincham",
+      "code": "ALT",
+      "short": "Altrincham",
+      "domain": "altrinchamfc.com",
+      "title": "2026 Roll of Honour",
+      "url": "https://altrinchamfc.com/blogs/news/2026-roll-of-honour",
+      "published": "2026-12-29T06:11:37Z"
+    },
+    {
+      "club": "Altrincham",
+      "code": "ALT",
+      "short": "Altrincham",
+      "domain": "altrinchamfc.com",
+      "title": "Alty TV Highlights | Alty 1 Barrow 1",
+      "url": "https://altrinchamfc.com/blogs/news/alty-tv-highlights-alty-1-barrow-1",
+      "published": "2026-12-29T06:10:31Z"
+    },
     {
       "club": "Kidderminster Harriers",
       "code": "KID",
@@ -865,6 +910,15 @@
       "code": "DOR",
       "short": "Dorking",
       "domain": "dorkingwanderers.com",
+      "title": "Match Gallery | Farnham Town 0-2 Dorking Wanderers",
+      "url": "https://dwfc.co.uk/2026/12/match-gallery-farnham-town-0-2-dorking-wanderers/",
+      "published": "2026-12-28T18:34:03Z"
+    },
+    {
+      "club": "Dorking Wanderers",
+      "code": "DOR",
+      "short": "Dorking",
+      "domain": "dorkingwanderers.com",
       "title": "Match Report | Farnham Town 0-2 Dorking Wanderers",
       "url": "https://dwfc.co.uk/2026/12/match-report-farnham-town-0-2-dorking-wanderers/",
       "published": "2026-12-28T18:33:56Z"
@@ -1021,6 +1075,15 @@
       "title": "Gallery | Avro (A)",
       "url": "https://curzon-ashton.co.uk/gallery-avro-a/",
       "published": "2026-12-28T12:52:34Z"
+    },
+    {
+      "club": "Enfield Town",
+      "code": "ENF",
+      "short": "Enfield",
+      "domain": "enfieldtownfootballclub.co.uk",
+      "title": "Whyteleafe (A) Rescheduled",
+      "url": "https://etfc.london/whyteleafe-a-rescheduled/",
+      "published": "2026-12-28T12:50:05Z"
     },
     {
       "club": "Woking",
@@ -1417,69 +1480,6 @@
       "title": "What Did The 1st Team Get Up To On Christmas Day?",
       "url": "https://torquayunited.com/what-did-the-1st-team-get-up-to-on-christmas-day/",
       "published": "2026-12-27T16:59:05Z"
-    },
-    {
-      "club": "Weston-super-Mare",
-      "code": "WSM",
-      "short": "Weston-s-Mare",
-      "domain": "wsmafc.co.uk",
-      "title": "Preview: Weston v Truro City",
-      "url": "https://wsmafc.co.uk/preview-truro-home-2627/",
-      "published": "2026-12-27T16:45:21Z"
-    },
-    {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "Horsham v Tonbridge Angels – match preview",
-      "url": "https://www.horshamfc.co.uk/2026/12/27/horsham-v-tonbridge-angels-match-preview-2/",
-      "published": "2026-12-27T16:30:30Z"
-    },
-    {
-      "club": "Yeovil Town",
-      "code": "YEO",
-      "short": "Yeovil",
-      "domain": "ytfc.net",
-      "title": "Away Supporters Notice – Woking",
-      "url": "https://ytfc.net/2026/12/away-supporters-notice-woking/",
-      "published": "2026-12-27T16:20:51Z"
-    },
-    {
-      "club": "Farnborough",
-      "code": "FAB",
-      "short": "Farnborough",
-      "domain": "farnboroughfc.co.uk",
-      "title": "Match Day Guide: AFC Totton (A)",
-      "url": "https://farnboroughfc.co.uk/2026/12/match-day-guide-afc-totton-a/",
-      "published": "2026-12-27T16:00:48Z"
-    },
-    {
-      "club": "Macclesfield",
-      "code": "MAC",
-      "short": "Macclesfield",
-      "domain": "macclesfieldfc.com",
-      "title": "Match Report: Macclesfield FC 2-2 Buxton FC",
-      "url": "https://macclesfieldfc.com/latest-news/match-report-macclesfield-fc-2-2-buxton-fc/",
-      "published": "2026-12-27T16:00:14Z"
-    },
-    {
-      "club": "York City",
-      "code": "YOR",
-      "short": "York",
-      "domain": "yorkcityfootballclub.co.uk",
-      "title": "Match Preview | Fleetwood Town (H) | Tuesday 29th December",
-      "url": "https://www.yorkcityfootballclub.co.uk/undefined/news/2026/december/27/match-preview-fleetwood-town-h-tuesday-29th-december/",
-      "published": "2026-12-27T15:50:00Z"
-    },
-    {
-      "club": "Altrincham",
-      "code": "ALT",
-      "short": "Altrincham",
-      "domain": "altrinchamfc.com",
-      "title": "Alty TV Away Shorts | Scunthorpe 0 Alty 3",
-      "url": "https://altrinchamfc.com/blogs/news/alty-tv-away-shorts-scunthorpe-utd-0-alty-3",
-      "published": "2026-12-27T15:40:03Z"
     }
   ]
 }
