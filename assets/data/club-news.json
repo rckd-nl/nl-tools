@@ -1,6 +1,6 @@
 {
   "version": "v1.34",
-  "generatedAt": "2026-12-29T18:00:57Z",
+  "generatedAt": "2026-12-29T23:36:04Z",
   "maxItems": 100,
   "sources": [
     {
@@ -80,16 +80,16 @@
       "domain": "fgr.co.uk",
       "feed": "https://www.fgr.co.uk/news-rss.xml",
       "ok": true,
-      "count": 4060,
+      "count": 4063,
       "error": ""
     },
     {
       "club": "Gateshead",
       "domain": "gateshead-fc.com",
-      "feed": "https://gateshead-fc.com/feed/",
-      "ok": true,
-      "count": 12,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Hartlepool United",
@@ -166,10 +166,10 @@
     {
       "club": "Wealdstone",
       "domain": "wealdstone-fc.com",
-      "feed": "https://www.wealdstonefc.com/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Woking",
@@ -249,7 +249,7 @@
       "feed": "",
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "HTTP 202"
     },
     {
       "club": "Curzon Ashton",
@@ -310,10 +310,10 @@
     {
       "club": "Marine",
       "domain": "marinefc.com",
-      "feed": "",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 403"
+      "feed": "https://marinefc.com/feed/",
+      "ok": true,
+      "count": 10,
+      "error": ""
     },
     {
       "club": "Merthyr Town",
@@ -358,18 +358,18 @@
     {
       "club": "South Shields",
       "domain": "southshieldsfc.co.uk",
-      "feed": "https://www.southshieldsfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Southport",
       "domain": "southportfc.net",
-      "feed": "https://southportfc.net/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Spennymoor Town",
@@ -438,10 +438,10 @@
     {
       "club": "Dorking Wanderers",
       "domain": "dorkingwanderers.com",
-      "feed": "https://dwfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 415"
     },
     {
       "club": "Dover Athletic",
@@ -510,10 +510,10 @@
     {
       "club": "Horsham",
       "domain": "horshamfc.co.uk",
-      "feed": "https://www.horshamfc.co.uk/feed/",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "feed": "",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 202"
     },
     {
       "club": "Maidenhead United",
@@ -582,6 +582,177 @@
   ],
   "items": [
     {
+      "club": "Forest Green Rovers",
+      "code": "FGR",
+      "short": "Forest Green",
+      "domain": "fgr.co.uk",
+      "title": "Match Report | FGR 6-0 Solihull",
+      "url": "https://www.fgr.co.uk/news/match-report-solihull-h/",
+      "published": "2026-12-29T23:00:00Z"
+    },
+    {
+      "club": "Weston-super-Mare",
+      "code": "WSM",
+      "short": "Weston-s-Mare",
+      "domain": "wsmafc.co.uk",
+      "title": "Match Highlights: WsM AFC 2 – 1 Truro City",
+      "url": "https://wsmafc.co.uk/match-highlights-wsm-afc-2-1-truro-city/",
+      "published": "2026-12-29T22:50:52Z"
+    },
+    {
+      "club": "Eastleigh",
+      "code": "EAS",
+      "short": "Eastleigh",
+      "domain": "eastleighfc.com",
+      "title": "Interview: Richard Hill Post-Wealdstone Draw",
+      "url": "https://eastleighfc.com/2026/12/interview-richard-hill-post-wealdstone-draw/",
+      "published": "2026-12-29T22:41:54Z"
+    },
+    {
+      "club": "Forest Green Rovers",
+      "code": "FGR",
+      "short": "Forest Green",
+      "domain": "fgr.co.uk",
+      "title": "Solihull Highlights",
+      "url": "https://www.fgr.co.uk/news/solihull-highlights/",
+      "published": "2026-12-29T22:33:00Z"
+    },
+    {
+      "club": "Forest Green Rovers",
+      "code": "FGR",
+      "short": "Forest Green",
+      "domain": "fgr.co.uk",
+      "title": "Solihull Reaction",
+      "url": "https://www.fgr.co.uk/news/solihull-reaction/",
+      "published": "2026-12-29T22:30:00Z"
+    },
+    {
+      "club": "Hartlepool United",
+      "code": "HAR",
+      "short": "Hartlepool",
+      "domain": "hartlepoolunited.co.uk",
+      "title": "MATCH REPORT | Pools complete unbeaten December with victory against Carlisle",
+      "url": "https://www.hartlepoolunited.co.uk/match-report-pools-complete-unbeaten-december-with-victory-against-carlisle/",
+      "published": "2026-12-29T22:04:32Z"
+    },
+    {
+      "club": "Eastleigh",
+      "code": "EAS",
+      "short": "Eastleigh",
+      "domain": "eastleighfc.com",
+      "title": "Report: Wealdstone 1-1 Eastleigh",
+      "url": "https://eastleighfc.com/2026/12/report-wealdstone-1-1-eastleigh/",
+      "published": "2026-12-29T21:46:50Z"
+    },
+    {
+      "club": "Hornchurch",
+      "code": "HOR",
+      "short": "Hornchurch",
+      "domain": "hornchurchfc.com",
+      "title": "Your Matchday Guide: Hartlepool United (H)",
+      "url": "https://hornchurchfc.com/your-matchday-guide-hartlepool-united-h/",
+      "published": "2026-12-29T21:06:56Z"
+    },
+    {
+      "club": "Hornchurch",
+      "code": "HOR",
+      "short": "Hornchurch",
+      "domain": "hornchurchfc.com",
+      "title": "Report: Boreham Wood (H)",
+      "url": "https://hornchurchfc.com/report-boreham-wood-h/",
+      "published": "2026-12-29T20:52:45Z"
+    },
+    {
+      "club": "Hornchurch",
+      "code": "HOR",
+      "short": "Hornchurch",
+      "domain": "hornchurchfc.com",
+      "title": "Highlights: Boreham Wood (H)",
+      "url": "https://hornchurchfc.com/highlights-boreham-wood-h/",
+      "published": "2026-12-29T20:45:13Z"
+    },
+    {
+      "club": "Hornchurch",
+      "code": "HOR",
+      "short": "Hornchurch",
+      "domain": "hornchurchfc.com",
+      "title": "Highlights: Southend United (A)",
+      "url": "https://hornchurchfc.com/highlights-southend-united-a/",
+      "published": "2026-12-29T20:43:53Z"
+    },
+    {
+      "club": "Hornchurch",
+      "code": "HOR",
+      "short": "Hornchurch",
+      "domain": "hornchurchfc.com",
+      "title": "Report: Southend United (A)",
+      "url": "https://hornchurchfc.com/report-southend-united-a/",
+      "published": "2026-12-29T20:42:28Z"
+    },
+    {
+      "club": "Woking",
+      "code": "WOK",
+      "short": "Woking",
+      "domain": "wokingfc.co.uk",
+      "title": "December 2026 Player of the Month",
+      "url": "https://wokingfc.co.uk/12/29/december-2026-player-of-the-month/",
+      "published": "2026-12-29T19:59:58Z"
+    },
+    {
+      "club": "Marine",
+      "code": "MAR",
+      "short": "Marine",
+      "domain": "marinefc.com",
+      "title": "Marine Sign Striker Jack Vale",
+      "url": "https://marinefc.com/marine-sign-striker-jack-vale/",
+      "published": "2026-12-29T19:24:06Z"
+    },
+    {
+      "club": "Radcliffe",
+      "code": "RAD",
+      "short": "Radcliffe",
+      "domain": "radcliffefc.com",
+      "title": "Highlights | Buxton 2-3 Radcliffe",
+      "url": "https://radcliffefc.com/highlights-buxton-2-3-radcliffe/",
+      "published": "2026-12-29T19:02:28Z"
+    },
+    {
+      "club": "Weston-super-Mare",
+      "code": "WSM",
+      "short": "Weston-s-Mare",
+      "domain": "wsmafc.co.uk",
+      "title": "Supporters’ Coach available for Dagenham & Redbridge trip",
+      "url": "https://wsmafc.co.uk/supporters-coach-available-for-dagenham-redbridge-trip/",
+      "published": "2026-12-29T18:45:54Z"
+    },
+    {
+      "club": "Dover Athletic",
+      "code": "DOV",
+      "short": "Dover",
+      "domain": "doverathletic.com",
+      "title": "Up Next: Dover Athletic vs Maidstone United",
+      "url": "https://doverathletic.com/news/up-next-dover-athletic-vs-maidstone-united-3/",
+      "published": "2026-12-29T18:31:11Z"
+    },
+    {
+      "club": "Macclesfield",
+      "code": "MAC",
+      "short": "Macclesfield",
+      "domain": "macclesfieldfc.com",
+      "title": "SILKMEN FAN CAM: AFC TELFORD UNITED (A)",
+      "url": "https://macclesfieldfc.com/latest-news/silkmen-fan-cam-afc-telford-united-a-2/",
+      "published": "2026-12-29T18:00:52Z"
+    },
+    {
+      "club": "Carlisle United",
+      "code": "CAR",
+      "short": "Carlisle",
+      "domain": "carlisleunited.co.uk",
+      "title": "CLUB STATEMENT: MARC TIERNEY",
+      "url": "https://www.carlisleunited.co.uk/news/club-statement-marc-tierney",
+      "published": "2026-12-29T17:58:38Z"
+    },
+    {
       "club": "Chelmsford City",
       "code": "CHC",
       "short": "Chelmsford",
@@ -607,15 +778,6 @@
       "title": "Vote for your WFCSA December 2026 Player of the Month",
       "url": "https://worthingfc.com/2026/12/vote-for-your-wfcsa-december-2026-player-of-the-month/",
       "published": "2026-12-29T17:33:43Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Home v Chorley Saturday 3pm",
-      "url": "https://southportfc.net/home-v-chorley-saturday-3pm/",
-      "published": "2026-12-29T17:25:33Z"
     },
     {
       "club": "Chesham United",
@@ -661,15 +823,6 @@
       "title": "Post-Southport: Phil Parkinson",
       "url": "https://chesterfc.com/12/29/post-southport-phil-parkinson/",
       "published": "2026-12-29T15:26:02Z"
-    },
-    {
-      "club": "Wealdstone",
-      "code": "WEA",
-      "short": "Wealdstone",
-      "domain": "wealdstone-fc.com",
-      "title": "LOCAL LEGEND: Last Chance To Nominate Yours",
-      "url": "https://www.wealdstonefc.com/local-legend-last-chance-to-nominate-yours/",
-      "published": "2026-12-29T15:07:41Z"
     },
     {
       "club": "Truro City",
@@ -724,6 +877,15 @@
       "title": "Club Calendars Now Just £5",
       "url": "https://torquayunited.com/club-calendars-now-just-5/",
       "published": "2026-12-29T14:22:47Z"
+    },
+    {
+      "club": "Marine",
+      "code": "MAR",
+      "short": "Marine",
+      "domain": "marinefc.com",
+      "title": "Morecambe 3-3 Marine",
+      "url": "https://marinefc.com/morecambe-3-3-marine/",
+      "published": "2026-12-29T14:01:07Z"
     },
     {
       "club": "Macclesfield",
@@ -787,15 +949,6 @@
       "title": "Emirates FA Cup | Barnet Ticket Collections",
       "url": "https://www.yorkcityfootballclub.co.uk/undefined/news/2026/december/29/emirates-fa-cup---barnet-ticket-collections/",
       "published": "2026-12-29T11:54:23Z"
-    },
-    {
-      "club": "Horsham",
-      "code": "HRS",
-      "short": "Horsham",
-      "domain": "horshamfc.co.uk",
-      "title": "Horsham 2-0 Tonbridge Angels – Match Report",
-      "url": "https://www.horshamfc.co.uk/2026/12/29/horsham-2-0-tonbridge-angels-match-report/",
-      "published": "2026-12-29T11:16:48Z"
     },
     {
       "club": "AFC Telford United",
@@ -906,15 +1059,6 @@
       "published": "2026-12-28T22:30:34Z"
     },
     {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Cal After The Defeat To Chester",
-      "url": "https://southportfc.net/cal-after-the-defeat-to-chester/",
-      "published": "2026-12-28T21:38:20Z"
-    },
-    {
       "club": "Weston-super-Mare",
       "code": "WSM",
       "short": "Weston-s-Mare",
@@ -949,15 +1093,6 @@
       "title": "REACTION | Downes on Crazy Spell in Oxford Defeat",
       "url": "https://herefordfc.co.uk/2026/12/reaction-downes-on-crazy-spell-in-oxford-defeat/",
       "published": "2026-12-28T21:15:34Z"
-    },
-    {
-      "club": "Southport",
-      "code": "SPT",
-      "short": "Southport",
-      "domain": "southportfc.net",
-      "title": "Southport 0 Chester 1",
-      "url": "https://southportfc.net/southport-0-chester-1/",
-      "published": "2026-12-28T21:12:39Z"
     },
     {
       "club": "Maidstone United",
@@ -1122,6 +1257,15 @@
       "published": "2026-12-28T19:00:10Z"
     },
     {
+      "club": "Radcliffe",
+      "code": "RAD",
+      "short": "Radcliffe",
+      "domain": "radcliffefc.com",
+      "title": "Match Report | Buxton 2-3 Radcliffe",
+      "url": "https://radcliffefc.com/match-report-buxton-2-3-radcliffe/",
+      "published": "2026-12-28T18:59:13Z"
+    },
+    {
       "club": "Kidderminster Harriers",
       "code": "KID",
       "short": "Kidderminster",
@@ -1156,24 +1300,6 @@
       "title": "Watch: Paul Wotton on 6-2 win at Tamworth",
       "url": "https://harriers.co.uk/news/2026/12/28/watch-paul-wotton-on-6-2-win-at-tamworth",
       "published": "2026-12-28T18:34:36Z"
-    },
-    {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Match Gallery | Farnham Town 0-2 Dorking Wanderers",
-      "url": "https://dwfc.co.uk/2026/12/match-gallery-farnham-town-0-2-dorking-wanderers/",
-      "published": "2026-12-28T18:34:03Z"
-    },
-    {
-      "club": "Dorking Wanderers",
-      "code": "DOR",
-      "short": "Dorking",
-      "domain": "dorkingwanderers.com",
-      "title": "Match Report | Farnham Town 0-2 Dorking Wanderers",
-      "url": "https://dwfc.co.uk/2026/12/match-report-farnham-town-0-2-dorking-wanderers/",
-      "published": "2026-12-28T18:33:56Z"
     },
     {
       "club": "Southend United",
@@ -1354,132 +1480,6 @@
       "title": "Whyteleafe (A) Rescheduled",
       "url": "https://etfc.london/whyteleafe-a-rescheduled/",
       "published": "2026-12-28T12:50:05Z"
-    },
-    {
-      "club": "Woking",
-      "code": "WOK",
-      "short": "Woking",
-      "domain": "wokingfc.co.uk",
-      "title": "Craig Ross previews our Bank Holiday clash with Yeovil Town",
-      "url": "https://wokingfc.co.uk/12/28/craig-ross-previews-our-bank-holiday-clash-with-yeovil-town/",
-      "published": "2026-12-28T12:35:45Z"
-    },
-    {
-      "club": "Woking",
-      "code": "WOK",
-      "short": "Woking",
-      "domain": "wokingfc.co.uk",
-      "title": "Access All Areas: Aldershot 1-2 Woking",
-      "url": "https://wokingfc.co.uk/12/28/access-all-areas-aldershot-1-2-woking/",
-      "published": "2026-12-28T12:34:23Z"
-    },
-    {
-      "club": "Radcliffe",
-      "code": "RAD",
-      "short": "Radcliffe",
-      "domain": "radcliffefc.com",
-      "title": "Match Preview | Buxton (A)",
-      "url": "https://radcliffefc.com/match-preview-buxton-a-3/",
-      "published": "2026-12-28T12:15:41Z"
-    },
-    {
-      "club": "Hereford",
-      "code": "HER",
-      "short": "Hereford",
-      "domain": "herefordfc.co.uk",
-      "title": "PREVIEW | Oxford City vs Hereford FC",
-      "url": "https://herefordfc.co.uk/2026/12/preview-oxford-city-vs-hereford-fc-2/",
-      "published": "2026-12-28T12:07:42Z"
-    },
-    {
-      "club": "Curzon Ashton",
-      "code": "CUR",
-      "short": "Curzon Ashton",
-      "domain": "curzon-ashton.co.uk",
-      "title": "Match Highlights | Avro 0 Curzon Ashton 2",
-      "url": "https://curzon-ashton.co.uk/match-highlights-avro-0-curzon-ashton-2/",
-      "published": "2026-12-28T12:04:47Z"
-    },
-    {
-      "club": "Slough Town",
-      "code": "SLO",
-      "short": "Slough",
-      "domain": "sloughtownfc.net",
-      "title": "Interview: McKimm after win at Chesham",
-      "url": "https://www.sloughtownfc.com/news/interview-mckimm-after-win-at-chesham",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "club": "Slough Town",
-      "code": "SLO",
-      "short": "Slough",
-      "domain": "sloughtownfc.net",
-      "title": "Chesham United 0-1 Slough Town: Thomas strikes as Rebels complete festive double",
-      "url": "https://www.sloughtownfc.com/match-reports/6012",
-      "published": "2026-12-28T12:00:00Z"
-    },
-    {
-      "club": "Forest Green Rovers",
-      "code": "FGR",
-      "short": "Forest Green",
-      "domain": "fgr.co.uk",
-      "title": "Match Info | Solihull Moors (H)",
-      "url": "https://www.fgr.co.uk/news/match-info-sollihull-moors/",
-      "published": "2026-12-28T11:30:00Z"
-    },
-    {
-      "club": "South Shields",
-      "code": "SSH",
-      "short": "South Shields",
-      "domain": "southshieldsfc.co.uk",
-      "title": "Club Statement: Hebburn Town",
-      "url": "https://www.southshieldsfc.co.uk/club-statement-hebburn-town/",
-      "published": "2026-12-28T11:26:04Z"
-    },
-    {
-      "club": "Chesham United",
-      "code": "CHU",
-      "short": "Chesham",
-      "domain": "cheshamunited.co.uk",
-      "title": "Lafleur levels for a Boxing Day point",
-      "url": "https://cheshamunited.co.uk/2026/12/lafleur-levels-for-a-boxing-day-point/",
-      "published": "2026-12-28T11:00:16Z"
-    },
-    {
-      "club": "Forest Green Rovers",
-      "code": "FGR",
-      "short": "Forest Green",
-      "domain": "fgr.co.uk",
-      "title": "Pre Solihull Thoughts",
-      "url": "https://www.fgr.co.uk/news/pre-solihull-thoughts/",
-      "published": "2026-12-28T10:30:00Z"
-    },
-    {
-      "club": "Hartlepool United",
-      "code": "HAR",
-      "short": "Hartlepool",
-      "domain": "hartlepoolunited.co.uk",
-      "title": "MATCH PREVIEW | Pete Wild’s Hartlepool travel to Carlisle",
-      "url": "https://www.hartlepoolunited.co.uk/match-preview-pete-wilds-hartlepool-travel-to-carlisle/",
-      "published": "2026-12-28T10:14:29Z"
-    },
-    {
-      "club": "Wealdstone",
-      "code": "WEA",
-      "short": "Wealdstone",
-      "domain": "wealdstone-fc.com",
-      "title": "HIGHLIGHTS: Boreham Wood 2-2 Wealdstone",
-      "url": "https://www.wealdstonefc.com/highlights-boreham-wood-2-2-wealdstone/",
-      "published": "2026-12-28T10:11:34Z"
-    },
-    {
-      "club": "Yeovil Town",
-      "code": "YEO",
-      "short": "Yeovil",
-      "domain": "ytfc.net",
-      "title": "Luke McCormick Recalled from AFC Fylde",
-      "url": "https://ytfc.net/2026/12/luke-mccormick-recalled-from-afc-fylde/",
-      "published": "2026-12-28T10:00:54Z"
     }
   ]
 }
